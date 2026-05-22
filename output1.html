@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!-- saved from url=(0079)file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Portfolio</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f4f4f4;
+        }
+
+        /* Navbar */
+
+        header{
+            background-color: #222;
+            padding: 15px 0;
+        }
+
+        nav{
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo{
+            color: white;
+        }
+
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li{
+            margin-left: 20px;
+        }
+
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Home Section */
+
+        .home{
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #dbeafe;
+        }
+
+        .home-text h1{
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .home-text h3{
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        .home-text p{
+            width: 60%;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Sections */
+
+        section{
+            padding: 60px 10%;
+        }
+
+        h2{
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        /* Skills */
+
+        .skills-box{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .skill{
+            background-color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Projects */
+
+        .project-container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .project-card{
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Contact */
+
+        form{
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        form input,
+        form textarea{
+            margin-bottom: 15px;
+            padding: 12px;
+            border: 1px solid #ccc;
+        }
+
+        footer{
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav>
+
+            <h2 class="logo">Divya Portfolio</h2>
+
+            <ul>
+                <li><a href="file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html#home">Home</a></li>
+                <li><a href="file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html#about">About</a></li>
+                <li><a href="file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html#skills">Skills</a></li>
+                <li><a href="file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html#projects">Projects</a></li>
+                <li><a href="file:///C:/Users/Divya%20satya%20sri/OneDrive/Desktop/internship/portfolio.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Home -->
+
+    <section class="home" id="home">
+
+        <div class="home-text">
+
+            <h1>Hello, I'm Divya</h1>
+
+            <h3>Full Stack Web Development Intern</h3>
+
+            <p>
+                I am passionate about web development and building responsive websites.
+            </p>
+
+            <button onclick="showMessage()">Hire Me</button>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a BTech CSE student interested in frontend and backend development.
+            I enjoy learning new technologies and creating web projects.
+        </p>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-box">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A responsive personal portfolio website using HTML, CSS and JavaScript.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Calculator App</h3>
+
+                <p>
+                    A basic calculator project with simple operations.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email">
+
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Divya Portfolio | All Rights Reserved</p>
+
+    </footer>
+
+    <script>
+
+        function showMessage(){
+
+            alert("Thank you for visiting my portfolio website!");
+
+        }
+
+    </script>
+
+
+</body></html>
